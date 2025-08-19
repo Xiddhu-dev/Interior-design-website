@@ -1,0 +1,16 @@
+# Ignore environment files (often store secrets)
+.env
+
+# Ignore node modules folder (if using Node.js)
+node_modules/
+
+# Ignore log files
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore build folders (if any)
+dist/
+build/
